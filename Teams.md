@@ -31,7 +31,7 @@ Ansprechpartner:
 - Sven Schatter
 - Philipp Konopac
 - Jannes Kretschmer
-- Nico Daßler
+- [Nico Daßler](https://github.com/truenicfel/)
 - [Daniel Gabl](http://github.com/DManstrator)
 
 # Team Preisberechnungsservice
