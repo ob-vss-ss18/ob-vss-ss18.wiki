@@ -18,9 +18,11 @@ Ansprechpartner:
 
 Ansprechpartner:
 
--
--
-...
+-Thomas Stachl
+- Chris Bramm
+- Sebastian Heunke
+- Lukas Marckmiller
+- Oliver Hauser
 
 # Team Bestandsverwaltungsservice
 
