@@ -14,7 +14,7 @@ Ansprechpartner: Caro Direnberger
 -
 ...
 
-# Team Kundenverwatungsservice
+# Team Kundenverwaltungsservice
 
 Ansprechpartner: Lukas Marckmiller
 
