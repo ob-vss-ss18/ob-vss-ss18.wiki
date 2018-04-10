@@ -26,10 +26,10 @@ Ansprechpartner: Lukas Marckmiller
 
 # Team Bestandsverwaltungsservice
 
-Ansprechpartner: 
+Ansprechpartner: [Philipp Konopac](https://github.com/konopac/)
 - Michael Eggers
 - Sven Schatter
-- Philipp Konopac
+- [Philipp Konopac](https://github.com/konopac/)
 - Jannes Kretschmer
 - [Nico Daßler](https://github.com/truenicfel/)
 - [Daniel Gabl](http://github.com/DManstrator)
