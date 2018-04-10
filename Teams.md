@@ -34,9 +34,7 @@ Ansprechpartner: Johannes Arzt
 - Sven Schatter
 - Philipp Konopac
 - Jannes Kretschmer
-- Nico Dassler
-...
-
+- Nico Daßler
 # Team Preisberechnungsservice
 
 Ansprechpartner:
