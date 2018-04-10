@@ -37,7 +37,7 @@ Ansprechpartner: Johannes Arzt
 - Nico Daßler
 # Team Preisberechnungsservice
 
-Ansprechpartner:
+Ansprechpartner:Matthias Herpers
 
 - Matthias Herpers
 - Andrea Limmer
