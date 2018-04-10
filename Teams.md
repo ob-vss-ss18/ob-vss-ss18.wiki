@@ -57,7 +57,7 @@ Ansprechpartner: Markus Krahl
 Ansprechpartner:
 
 - Ehsan Moslehi
--
+- Korbinian Karl
 ...
 
 # Team Reservierungsservice
