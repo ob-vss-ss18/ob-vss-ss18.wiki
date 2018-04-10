@@ -32,6 +32,8 @@ Ansprechpartner:
 - Philipp Konopac
 - Jannes Kretschmer
 - Nico Daßler
+- [Daniel Gabl](http://github.com/DManstrator)
+
 # Team Preisberechnungsservice
 
 Ansprechpartner:Matthias Herpers
