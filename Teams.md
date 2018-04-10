@@ -75,6 +75,7 @@ Ansprechpartner:
 
 - [Felix Maurer](https://github.com/skyfmmf)
 - [Marita Segl](https://github.com/MarEliSeg)
+
 ...
 
 # Team Statistikservice
