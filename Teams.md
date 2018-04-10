@@ -8,7 +8,7 @@ Ansprechpartner:
 
 # Frontend-Team
 
-Ansprechpartner:
+Ansprechpartner: Caro Direnberger
 
 -
 -
