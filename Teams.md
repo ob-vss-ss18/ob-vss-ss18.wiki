@@ -66,6 +66,8 @@ Ansprechpartner:Johannes Arzt
 
 - Mark Tripolt
 - Tom Maier
+- Paul Masch
+- Ömer Ergan
 ...
 
 # Team Verleihservice
