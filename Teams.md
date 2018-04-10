@@ -64,7 +64,7 @@ Ansprechpartner: Ehsan Moslehi (Github: eca852)
 
 # Team Reservierungsservice
 
-Ansprechpartner:Johannes Arzt
+Ansprechpartner: Johannes Arzt (https://github.com/Johdeath)
 
 - Mark Tripolt
 - Tom Maier
