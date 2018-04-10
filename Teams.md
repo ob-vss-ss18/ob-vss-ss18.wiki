@@ -45,10 +45,11 @@ Ansprechpartner:
 
 # Team Leasingsvertragsservice
 
-Ansprechpartner:
+Ansprechpartner: Markus Krahl
 
 -
-- Markus Krahl
+-
+
 ...
 
 # Team Rechnungs- und Mailingservice
