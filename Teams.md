@@ -8,9 +8,9 @@ Ansprechpartner: [Wolfgang Gabler](https://github.com/hilakista)
 
 # Frontend-Team
 
-Ansprechpartner: Caro Direnberger
+Ansprechpartner: [Caro Direnberger](https://github.com/Evyl1303)
 
-- Juliane Seidl
+- [Juliane Seidl](https://github.com/lujenia)
 -
 ...
 
