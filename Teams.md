@@ -58,6 +58,7 @@ Ansprechpartner: Ehsan Moslehi (Github: eca852)
 
 - Ehsan Moslehi
 - Korbinian Karl
+- [Elias Porcio](https://github.com/fiskus2)
 ...
 
 # Team Reservierungsservice
