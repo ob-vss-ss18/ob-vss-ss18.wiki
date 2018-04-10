@@ -1,6 +1,6 @@
 # Core-Team/Release Engineering Team
 
-Ansprechpartner: Wolfgang Gabler
+Ansprechpartner: Wolfgang Gabler (hilakista)
 
 - Leon Kladnik
 -
