@@ -28,7 +28,7 @@ Ansprechpartner: Lukas Marckmiller
 
 Ansprechpartner: Johannes Arzt
 
-- Mark Trippelt
+- Mark Tripolt
 - Tom Maier
 - Michael Eggers
 - Sven Schatter
