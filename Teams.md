@@ -54,7 +54,7 @@ Ansprechpartner: Markus Krahl
 
 # Team Rechnungs- und Mailingservice
 
-Ansprechpartner:Ehsan Moslehi
+Ansprechpartner: Ehsan Moslehi
 
 - Ehsan Moslehi
 - Korbinian Karl
