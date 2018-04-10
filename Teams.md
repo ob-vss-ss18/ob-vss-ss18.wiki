@@ -10,7 +10,7 @@ Ansprechpartner:
 
 Ansprechpartner:
 
-- Caro Direnberger
+-
 -
 ...
 
@@ -30,7 +30,7 @@ Ansprechpartner: Johannes Arzt
 
 - Mark Trippelt
 - Tom Maier
-- Sven Schatter
+- Michael Eggers
 ...
 
 # Team Preisberechnungsservice
