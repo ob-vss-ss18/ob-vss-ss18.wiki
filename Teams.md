@@ -16,10 +16,10 @@ Ansprechpartner:
 
 # Team Kundenverwatungsservice
 
-Ansprechpartner:
+Ansprechpartner: Lukas Marckmiller
 
--Thomas Stachl
-- Chris Bramm
+- Thomas Stachl
+- Chris Brammer
 - Sebastian Heunke
 - Lukas Marckmiller
 - Oliver Hauser
