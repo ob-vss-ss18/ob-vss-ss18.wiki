@@ -1,6 +1,6 @@
 # Core-Team/Release Engineering Team
 
-Ansprechpartner:
+Ansprechpartner: Wolfgang Gabler
 
 -
 -
