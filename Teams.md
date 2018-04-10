@@ -26,10 +26,10 @@ Ansprechpartner: Lukas Marckmiller
 
 # Team Bestandsverwaltungsservice
 
-Ansprechpartner:
+Ansprechpartner: Johannes Arzt
 
--
--
+- Mark Trippelt
+- Tom Maier
 ...
 
 # Team Preisberechnungsservice
