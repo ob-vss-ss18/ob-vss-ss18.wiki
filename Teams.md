@@ -26,10 +26,7 @@ Ansprechpartner: Lukas Marckmiller
 
 # Team Bestandsverwaltungsservice
 
-Ansprechpartner: Johannes Arzt
-
-- Mark Tripolt
-- Tom Maier
+Ansprechpartner: 
 - Michael Eggers
 - Sven Schatter
 - Philipp Konopac
@@ -63,10 +60,10 @@ Ansprechpartner: Ehsan Moslehi (Github: eca852)
 
 # Team Reservierungsservice
 
-Ansprechpartner:
+Ansprechpartner:Johannes Arzt
 
--
--
+- Mark Tripolt
+- Tom Maier
 ...
 
 # Team Verleihservice
