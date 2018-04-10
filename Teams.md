@@ -32,6 +32,9 @@ Ansprechpartner: Johannes Arzt
 - Tom Maier
 - Michael Eggers
 - Sven Schatter
+- Philipp Konopac
+- Jannes Kretschmer
+- Nico Dassler
 ...
 
 # Team Preisberechnungsservice
