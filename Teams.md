@@ -1,6 +1,6 @@
 # Core-Team/Release Engineering Team
 
-Ansprechpartner: Wolfgang Gabler (hilakista)
+Ansprechpartner: Wolfgang Gabler
 
 - Leon Kladnik
 -
@@ -55,7 +55,7 @@ Ansprechpartner: Markus Krahl
 
 # Team Rechnungs- und Mailingservice
 
-Ansprechpartner: Ehsan Moslehi
+Ansprechpartner: Ehsan Moslehi (Github: eca852)
 
 - Ehsan Moslehi
 - Korbinian Karl
