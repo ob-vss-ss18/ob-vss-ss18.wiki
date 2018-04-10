@@ -31,6 +31,7 @@ Ansprechpartner: Johannes Arzt
 - Mark Trippelt
 - Tom Maier
 - Michael Eggers
+- Sven Schatter
 ...
 
 # Team Preisberechnungsservice
