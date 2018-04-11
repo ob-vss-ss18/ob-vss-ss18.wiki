@@ -70,7 +70,7 @@ Ansprechpartner: [Johannes Arzt](https://github.com/Johdeath)
 - Tom Maier
 - Paul Masch
 - Ömer Ergan
-...
+- [Anja Wimmer](https://github.com/AnyaW)
 
 # Team Verleihservice
 
