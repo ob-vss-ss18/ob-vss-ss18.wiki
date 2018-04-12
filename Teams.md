@@ -71,6 +71,7 @@ Ansprechpartner: [Johannes Arzt](https://github.com/Johdeath)
 - Paul Masch
 - Ömer Ergan
 - [Anja Wimmer](https://github.com/AnyaW)
+- [Alioun Diagne](https://github.com/Alioun)
 
 # Team Verleihservice
 
