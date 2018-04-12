@@ -1,6 +1,7 @@
 # Repositories
 
 - [Core](https://github.com/ob-vss-ss18/ppl-core)
+- [Client](https://github.com/ob-vss-ss18/ppl-client)
 - [Kundenverwaltung](https://github.com/ob-vss-ss18/ppl-customer)
 - [Bestandsverwaltung](https://github.com/ob-vss-ss18/ppl-stock)
 - [Preisberechnung](https://github.com/ob-vss-ss18/ppl-pricecalculator)
