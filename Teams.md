@@ -14,7 +14,7 @@ Ansprechpartner: [Caro Direnberger](https://github.com/Evyl1303)
 - [Ömer Ergan](https://github.com/erganmedia)
 - [Paul Masch](https://github.com/PMmuc)
 - [Anja Wimmer](https://github.com/AnyaW)
-...
+
 
 # Team Kundenverwaltungsservice
 
