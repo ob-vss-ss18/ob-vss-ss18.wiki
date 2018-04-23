@@ -13,7 +13,7 @@ Ansprechpartner: [Caro Direnberger](https://github.com/Evyl1303)
 - [Juliane Seidl](https://github.com/lujenia)
 - [Ömer Ergan](https://github.com/erganmedia)
 - [Paul Masch](https://github.com/PMmuc)
-- [Anja Wimmer](https://github.com/AnyaW)
+
 
 
 # Team Kundenverwaltungsservice
@@ -72,6 +72,8 @@ Ansprechpartner: [Johannes Arzt](https://github.com/Johdeath)
 - Mark Tripolt
 - Tom Maier
 - [Alioun Diagne](https://github.com/Alioun)
+- [Anja Wimmer](https://github.com/AnyaW)
+
 
 # Team Verleihservice
 
