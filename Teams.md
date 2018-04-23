@@ -11,8 +11,8 @@ Ansprechpartner: [Wolfgang Gabler](https://github.com/hilakista)
 Ansprechpartner: [Caro Direnberger](https://github.com/Evyl1303)
 
 - [Juliane Seidl](https://github.com/lujenia)
-- Ömer Ergan
-- Paul Masch
+- [Ömer Ergan](https://github.com/erganmedia)
+- [Paul Masch](https://github.com/PMmuc)
 ...
 
 # Team Kundenverwaltungsservice
