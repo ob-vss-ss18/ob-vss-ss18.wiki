@@ -61,7 +61,7 @@ Ansprechpartner: Markus Krahl
 Ansprechpartner: Ehsan Moslehi (Github: eca852)
 
 - Ehsan Moslehi
-- Korbinian Karl
+- [Korbinian Karl](https://github.com/korbster)
 - [Elias Porcio](https://github.com/fiskus2)
 ...
 
