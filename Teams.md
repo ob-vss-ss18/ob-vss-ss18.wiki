@@ -52,6 +52,7 @@ Ansprechpartner: Markus Krahl
 - Dominik Grenz
 - Yo Havlik
 - Tobias Kroiss
+- Robert Altvatter
 ...
 
 # Team Rechnungs- und Mailingservice
