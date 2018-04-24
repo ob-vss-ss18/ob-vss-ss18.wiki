@@ -76,7 +76,7 @@ Ansprechpartner: [Johannes Arzt](https://github.com/Johdeath)
 
 # Team Verleihservice
 
-Ansprechpartner:
+Ansprechpartnerin: [Marita Segl](https://github.com/MarEliSeg)
 
 - [Felix Maurer](https://github.com/skyfmmf)
 - [Marita Segl](https://github.com/MarEliSeg)
