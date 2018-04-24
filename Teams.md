@@ -28,13 +28,12 @@ Ansprechpartner: Lukas Marckmiller
 
 # Team Bestandsverwaltungsservice
 
-Ansprechpartner: [Nico Daßler](https://github.com/truenicfel/)
+Ansprechpartner:  [Daniel Gabl](http://github.com/DManstrator)
 - Michael Eggers
 - Sven Schatter
 - [Philipp Konopac](https://github.com/konopac/)
 - Jannes Kretschmer
-- [Daniel Gabl](http://github.com/DManstrator)
-
+- [Nico Daßler](https://github.com/truenicfel/)
 # Team Preisberechnungsservice
 
 Ansprechpartner:Matthias Herpers
