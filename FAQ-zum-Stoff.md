@@ -8,7 +8,7 @@ Beispielklausuren und Aufgaben habe ich leider noch keine.
 <details>
 <summary><strong>Wie gut müssen wir uns für die Prüfung mit Go bzw den programmierbare spielen in Scala in den Folien auskennen?</strong></summary>
 
-Sie müssen auf keinen Fall selbst Code schreiben.
+Sie müssen auf keinen Fall selbst Code **schreiben**. Lesen können, sollte aber kein Problem sein. Viel wichtiger sind die Konzepte.
 
 </details>
 
