@@ -1,4 +1,24 @@
 <details>
+<summary><strong>Stoffeingrenzung</strong></summary>
+
+1.  Einführung
+    - Wissensfragen
+2.  ~~Programmiermodelle für verteilten Speicher~~
+    - nicht klausurrelevant
+3.  ~~RMI~~
+    - nicht klausurrelevant
+4.  Actors & Akka
+    - Wissensfragen
+    - Code verstehen und erklären
+5.  Parallelisierung
+    - Wissensfragen
+    - Rechnung mit konkretem Beispiel
+6.  Verteilte Algorithmen
+    - Wissensfragen
+    - Algorithmen mit konkretem Beispiel
+</details>
+
+<details>
 <summary><strong>Gibt es außerdem Beispielklausuren oder Aufgaben zur Vorbereitung?</strong></summary>
 
 Beispielklausuren und Aufgaben habe ich leider noch keine.
